@@ -3,7 +3,7 @@ pipeline{
     stages{
         stage('Build'){
             steps{
-                echo 'Build the application'
+                echo 'Build the application, sujan done some change'
             }
         }
         stage('Sonar'){
